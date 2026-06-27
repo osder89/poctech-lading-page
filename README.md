@@ -74,6 +74,20 @@ Ahi se configuran:
 - Testimonios
 - Tecnologias
 
+La configuracion SEO esta en:
+
+```text
+src/data/seo.ts
+```
+
+Actualmente la URL base es:
+
+```text
+https://poctech.vercel.app
+```
+
+Cuando exista un dominio propio, se puede cambiar desde `src/data/seo.ts` o configurar la variable `NEXT_PUBLIC_SITE_URL` en Vercel.
+
 ## Instalacion
 
 El proyecto incluye `.npmrc` para usar el registry oficial de npm:
@@ -132,6 +146,27 @@ Contacto configurado actualmente:
 
 - Email: poctech.contactos@gmail.com
 - WhatsApp: 59178575353
+
+## SEO
+
+El proyecto incluye la base tecnica para indexacion:
+
+- Metadata global para titulo, descripcion y keywords.
+- Canonical hacia la URL principal.
+- Open Graph y Twitter Card con imagen social.
+- `robots.txt`.
+- `sitemap.xml`.
+- `manifest.webmanifest`.
+- Schema JSON-LD para Organization, WebSite y Service.
+
+Despues del despliegue, revisar:
+
+```text
+https://poctech.vercel.app/robots.txt
+https://poctech.vercel.app/sitemap.xml
+```
+
+Luego enviar el sitemap en Google Search Console.
 
 ## Notas de mantenimiento
 

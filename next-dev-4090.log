@@ -112,3 +112,13 @@ Creating turbopack project {
 ✓ Compiled in 47ms
  GET / 200 in 318ms (next.js: 171ms, application-code: 146ms)
  GET / 200 in 437ms (next.js: 4ms, application-code: 432ms)
+✓ Compiled in 257ms
+ GET / 200 in 1757ms (next.js: 315ms, application-code: 1442ms)
+ GET / 200 in 1214ms (next.js: 6ms, application-code: 1208ms)
+ GET / 200 in 242ms (next.js: 10ms, application-code: 232ms)
+ GET / 200 in 124ms (next.js: 6ms, application-code: 118ms)
+ GET /manifest.webmanifest 200 in 886ms (next.js: 860ms, application-code: 26ms)
+ GET /robots.txt 200 in 706ms (next.js: 679ms, application-code: 27ms)
+ GET /sitemap.xml 200 in 840ms (next.js: 808ms, application-code: 32ms)
+ GET / 200 in 848ms (next.js: 7ms, application-code: 841ms)
+ GET / 200 in 413ms (next.js: 5ms, application-code: 408ms)
