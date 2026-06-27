@@ -1,0 +1,7 @@
+<svg width="760" height="220" viewBox="0 0 760 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="18" y="18" width="184" height="184" rx="34" fill="#F7A900"/>
+  <path d="M79 122V89C79 66 97 54 121 54H134C159 54 177 72 177 98C177 124 159 142 132 142H109" stroke="#111111" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="63" y="145" width="21" height="21" rx="5" fill="#FFFFFF"/>
+  <text x="242" y="98" fill="#111111" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="900">PocTech</text>
+  <text x="244" y="148" fill="#D98400" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="800" letter-spacing="9">SOFTWARE A MEDIDA</text>
+</svg>
